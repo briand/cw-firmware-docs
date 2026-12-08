@@ -7,7 +7,7 @@ mode.
 ## CW decode display
 
 While in CW mode, the firmware decodes what's being keyed — your own
-sending, or whatever Morse it hears on the receive audio — and prints the
+sending only, not the received audio — and prints the
 decoded text across the middle line of the screen.
 
 - Shows up to ~19 characters at a time; once the line fills, older text
